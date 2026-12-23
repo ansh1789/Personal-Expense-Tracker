@@ -1,0 +1,521 @@
+transaction_id,date,description,amount,transaction_type,category,payment_method
+TXN00001,2025-11-01,Monthly Salary,50000.0,Income,Income,UPI
+TXN00002,2025-11-01,Barbershop,1061.6,Expense,Personal Care,Credit Card
+TXN00003,2025-11-02,Gym Membership,1212.24,Expense,Health & Medical,Cash
+TXN00004,2025-11-02,Prime Video,1629.07,Expense,Entertainment,Debit Card
+TXN00005,2025-11-02,Dental Clinic,3508.98,Expense,Health & Medical,Net Banking
+TXN00006,2025-11-04,Online Workshop,2267.14,Expense,Education,Credit Card
+TXN00007,2025-11-05,Electricity Bill,1143.0,Expense,Bills & Utilities,Debit Card
+TXN00008,2025-11-05,SIP – Mutual Fund,4849.42,Expense,Investments,Cash
+TXN00009,2025-11-05,Stationery,4992.58,Expense,Education,UPI
+TXN00010,2025-11-05,Gold ETF,3344.1,Expense,Investments,UPI
+TXN00011,2025-11-05,Swiggy Order,1895.6,Expense,Food & Dining,Credit Card
+TXN00012,2025-11-06,Internet Recharge,778.62,Expense,Bills & Utilities,Credit Card
+TXN00013,2025-11-06,Mobile Recharge,306.07,Expense,Bills & Utilities,Cash
+TXN00014,2025-11-07,Netflix,622.19,Expense,Entertainment,Net Banking
+TXN00015,2025-11-07,Spotify Premium,113.43,Expense,Entertainment,UPI
+TXN00016,2025-11-09,Netflix,927.53,Expense,Entertainment,UPI
+TXN00017,2025-11-10,Society Maintenance,2429.66,Expense,Bills & Utilities,Cash
+TXN00018,2025-11-10,Salon Visit,1499.87,Expense,Personal Care,Debit Card
+TXN00019,2025-11-11,More Supermarket,881.99,Expense,Groceries,Credit Card
+TXN00020,2025-11-12,RD Installment,3107.56,Expense,Investments,Cash
+TXN00021,2025-11-14,Apollo Pharmacy,602.95,Expense,Health & Medical,Net Banking
+TXN00022,2025-11-14,Bus Booking (Redbus),20821.79,Expense,Travel,Debit Card
+TXN00023,2025-11-15,Gas Cylinder,892.76,Expense,Bills & Utilities,Net Banking
+TXN00024,2025-11-15,More Supermarket,2429.2,Expense,Groceries,Debit Card
+TXN00025,2025-11-15,Petrol Pump,1068.91,Expense,Transport,Debit Card
+TXN00026,2025-11-16,Internet Recharge,2969.46,Expense,Bills & Utilities,Cash
+TXN00027,2025-11-16,Toll Tax,100.46,Expense,Transport,UPI
+TXN00028,2025-11-17,Spotify Premium,1164.12,Expense,Entertainment,Credit Card
+TXN00029,2025-11-17,Hotel Stay,17137.02,Expense,Travel,Debit Card
+TXN00030,2025-11-19,Udemy Course,1709.68,Expense,Education,Debit Card
+TXN00031,2025-11-20,Piped Gas Bill,353.12,Expense,Bills & Utilities,UPI
+TXN00032,2025-11-20,Rapido Bike,1215.75,Expense,Transport,Cash
+TXN00033,2025-11-21,Flight Booking,10771.01,Expense,Travel,Cash
+TXN00034,2025-11-21,Society Maintenance,3470.25,Expense,Bills & Utilities,Cash
+TXN00035,2025-11-22,Gaming Purchase,1687.65,Expense,Entertainment,UPI
+TXN00036,2025-11-23,Disney+ Hotstar,1792.55,Expense,Entertainment,Net Banking
+TXN00037,2025-11-23,RD Installment,9819.87,Expense,Investments,Debit Card
+TXN00038,2025-11-24,Apollo Pharmacy,2937.35,Expense,Health & Medical,Credit Card
+TXN00039,2025-11-26,Nykaa Order,4900.89,Expense,Shopping,Net Banking
+TXN00040,2025-11-27,Barbeque Nation,1675.76,Expense,Food & Dining,UPI
+TXN00041,2025-11-27,Ajio Shopping,2705.86,Expense,Shopping,UPI
+TXN00042,2025-11-28,Yoga Classes,1331.73,Expense,Health & Medical,UPI
+TXN00043,2025-12-01,Monthly Salary,50000.0,Income,Income,Credit Card
+TXN00044,2025-12-01,Petrol Pump,912.81,Expense,Transport,Cash
+TXN00045,2025-12-02,Gym Membership,1227.57,Expense,Health & Medical,Cash
+TXN00046,2025-12-02,Medplus Pharmacy,1111.08,Expense,Health & Medical,UPI
+TXN00047,2025-12-02,Library Fee,2127.76,Expense,Education,UPI
+TXN00048,2025-12-03,Udemy Course,1608.52,Expense,Education,UPI
+TXN00049,2025-12-04,Max Fashion,7996.88,Expense,Shopping,Net Banking
+TXN00050,2025-12-05,Electricity Bill,1223.78,Expense,Bills & Utilities,Debit Card
+TXN00051,2025-12-05,SIP – Mutual Fund,4812.41,Expense,Investments,Net Banking
+TXN00052,2025-12-06,Internet Recharge,781.25,Expense,Bills & Utilities,Credit Card
+TXN00053,2025-12-06,Mobile Recharge,312.67,Expense,Bills & Utilities,Debit Card
+TXN00054,2025-12-06,Mobile Recharge,3491.51,Expense,Bills & Utilities,UPI
+TXN00055,2025-12-07,Netflix,623.18,Expense,Entertainment,Net Banking
+TXN00056,2025-12-07,Spotify Premium,114.2,Expense,Entertainment,Debit Card
+TXN00057,2025-12-08,Haircut,808.24,Expense,Personal Care,Credit Card
+TXN00058,2025-12-09,Bus Booking (Redbus),20849.01,Expense,Travel,Credit Card
+TXN00059,2025-12-09,Bus Ticket,1297.2,Expense,Transport,Net Banking
+TXN00060,2025-12-09,RD Installment,3951.46,Expense,Investments,Credit Card
+TXN00061,2025-12-10,Society Maintenance,2525.93,Expense,Bills & Utilities,UPI
+TXN00062,2025-12-11,Nature's Basket,803.83,Expense,Groceries,Credit Card
+TXN00063,2025-12-12,Uber Ride,912.8,Expense,Transport,Credit Card
+TXN00064,2025-12-12,Nature's Basket,2023.16,Expense,Groceries,Cash
+TXN00065,2025-12-15,Gas Cylinder,862.09,Expense,Bills & Utilities,Debit Card
+TXN00066,2025-12-16,Gym Membership,1367.92,Expense,Health & Medical,Cash
+TXN00067,2025-12-17,Books Purchase,2160.07,Expense,Education,Debit Card
+TXN00068,2025-12-17,Lifestyle Store,6055.6,Expense,Shopping,Credit Card
+TXN00069,2025-12-17,Haircut,626.67,Expense,Personal Care,Net Banking
+TXN00070,2025-12-18,Gym Membership,3774.03,Expense,Health & Medical,Debit Card
+TXN00071,2025-12-20,Piped Gas Bill,361.53,Expense,Bills & Utilities,Cash
+TXN00072,2025-12-21,Internet Recharge,1073.33,Expense,Bills & Utilities,UPI
+TXN00073,2025-12-22,Mobile Recharge,950.69,Expense,Bills & Utilities,Credit Card
+TXN00074,2025-12-22,Yoga Classes,3643.32,Expense,Health & Medical,UPI
+TXN00075,2025-12-23,Ajio Shopping,6502.57,Expense,Shopping,Cash
+TXN00076,2025-12-23,Nature's Basket,1514.31,Expense,Groceries,Net Banking
+TXN00077,2025-12-23,Netflix,1310.92,Expense,Entertainment,Credit Card
+TXN00078,2025-12-29,Barbeque Nation,1034.32,Expense,Food & Dining,Cash
+TXN00079,2025-12-29,Ajio Shopping,2041.43,Expense,Shopping,Net Banking
+TXN00080,2025-12-30,Lab Tests,1422.67,Expense,Health & Medical,Net Banking
+TXN00081,2025-12-30,Apollo Pharmacy,3356.77,Expense,Health & Medical,Cash
+TXN00082,2026-01-01,Monthly Salary,50000.0,Income,Income,Debit Card
+TXN00083,2026-01-02,Gym Membership,1159.52,Expense,Health & Medical,Debit Card
+TXN00084,2026-01-02,Coursera Subscription,4046.8,Expense,Education,Cash
+TXN00085,2026-01-03,Flipkart Order,6176.0,Expense,Shopping,Debit Card
+TXN00086,2026-01-04,Barbershop,564.79,Expense,Personal Care,UPI
+TXN00087,2026-01-04,Gym Membership,3779.19,Expense,Health & Medical,Net Banking
+TXN00088,2026-01-04,Netflix,1179.94,Expense,Entertainment,Cash
+TXN00089,2026-01-05,Electricity Bill,1209.28,Expense,Bills & Utilities,UPI
+TXN00090,2026-01-05,SIP – Mutual Fund,4854.75,Expense,Investments,Debit Card
+TXN00091,2026-01-05,Gold ETF,1387.8,Expense,Investments,Net Banking
+TXN00092,2026-01-06,Internet Recharge,762.71,Expense,Bills & Utilities,Credit Card
+TXN00093,2026-01-06,Mobile Recharge,307.16,Expense,Bills & Utilities,UPI
+TXN00094,2026-01-06,Grooming Products,1217.92,Expense,Personal Care,UPI
+TXN00095,2026-01-06,Salon Visit,921.05,Expense,Personal Care,Cash
+TXN00096,2026-01-06,Apollo Pharmacy,4190.68,Expense,Health & Medical,Cash
+TXN00097,2026-01-07,Netflix,672.06,Expense,Entertainment,UPI
+TXN00098,2026-01-07,Spotify Premium,117.57,Expense,Entertainment,Net Banking
+TXN00099,2026-01-08,Flipkart Order,7150.79,Expense,Shopping,Cash
+TXN00100,2026-01-08,Lifestyle Store,6181.7,Expense,Shopping,Debit Card
+TXN00101,2026-01-09,Coursera Subscription,441.37,Expense,Education,Net Banking
+TXN00102,2026-01-09,Dental Clinic,1980.86,Expense,Health & Medical,Cash
+TXN00103,2026-01-10,Society Maintenance,2533.92,Expense,Bills & Utilities,Debit Card
+TXN00104,2026-01-10,Bus Ticket,605.4,Expense,Transport,Credit Card
+TXN00105,2026-01-10,Office Canteen,1507.69,Expense,Food & Dining,Credit Card
+TXN00106,2026-01-13,Doctor Consultation,559.18,Expense,Health & Medical,Debit Card
+TXN00107,2026-01-13,Piped Gas Bill,1850.26,Expense,Bills & Utilities,UPI
+TXN00108,2026-01-15,Gas Cylinder,918.16,Expense,Bills & Utilities,UPI
+TXN00109,2026-01-15,Stock Purchase,799.92,Expense,Investments,UPI
+TXN00110,2026-01-16,Netflix,1498.57,Expense,Entertainment,Credit Card
+TXN00111,2026-01-17,Udemy Course,2450.82,Expense,Education,Debit Card
+TXN00112,2026-01-18,Water Bill,1762.75,Expense,Bills & Utilities,UPI
+TXN00113,2026-01-18,Doctor Consultation,3722.22,Expense,Health & Medical,Debit Card
+TXN00114,2026-01-18,RD Installment,1137.77,Expense,Investments,UPI
+TXN00115,2026-01-18,Myntra Shopping,1547.15,Expense,Shopping,Credit Card
+TXN00116,2026-01-19,Zara Purchase,4957.19,Expense,Shopping,Debit Card
+TXN00117,2026-01-19,Domino's Pizza,1704.41,Expense,Food & Dining,UPI
+TXN00118,2026-01-20,Piped Gas Bill,353.82,Expense,Bills & Utilities,Credit Card
+TXN00119,2026-01-20,Water Bill,2021.57,Expense,Bills & Utilities,Credit Card
+TXN00120,2026-01-20,Haldiram's,1895.95,Expense,Food & Dining,Cash
+TXN00121,2026-01-20,Flight Booking,17012.23,Expense,Travel,Debit Card
+TXN00122,2026-01-22,Stationery,3587.2,Expense,Education,Cash
+TXN00123,2026-01-23,Auto Rickshaw,85.94,Expense,Transport,Debit Card
+TXN00124,2026-01-23,Flipkart Order,4755.87,Expense,Shopping,Debit Card
+TXN00125,2026-01-23,Metro Recharge,1095.72,Expense,Transport,UPI
+TXN00126,2026-01-24,Coursera Subscription,4907.47,Expense,Education,Cash
+TXN00127,2026-01-25,Train Ticket,24111.5,Expense,Travel,UPI
+TXN00128,2026-01-27,Holiday Package,20884.63,Expense,Travel,Debit Card
+TXN00129,2026-01-28,Udemy Course,4090.46,Expense,Education,Debit Card
+TXN00130,2026-01-28,Stationery,1843.17,Expense,Education,Debit Card
+TXN00131,2026-01-29,Office Canteen,1754.6,Expense,Food & Dining,Cash
+TXN00132,2026-01-30,Skincare Products,170.31,Expense,Personal Care,Credit Card
+TXN00133,2026-01-30,RD Installment,4907.55,Expense,Investments,Cash
+TXN00134,2026-01-31,Airbnb,1437.3,Expense,Travel,Cash
+TXN00135,2026-02-01,Monthly Salary,50000.0,Income,Income,Cash
+TXN00136,2026-02-01,Grooming Products,549.7,Expense,Personal Care,UPI
+TXN00137,2026-02-02,Gym Membership,1236.61,Expense,Health & Medical,Net Banking
+TXN00138,2026-02-05,Electricity Bill,1227.5,Expense,Bills & Utilities,Credit Card
+TXN00139,2026-02-05,SIP – Mutual Fund,4883.87,Expense,Investments,Credit Card
+TXN00140,2026-02-06,Internet Recharge,795.98,Expense,Bills & Utilities,Debit Card
+TXN00141,2026-02-06,Mobile Recharge,313.64,Expense,Bills & Utilities,Cash
+TXN00142,2026-02-06,Star Bazaar,1078.34,Expense,Groceries,Credit Card
+TXN00143,2026-02-07,Netflix,630.8,Expense,Entertainment,Debit Card
+TXN00144,2026-02-07,Spotify Premium,123.08,Expense,Entertainment,UPI
+TXN00145,2026-02-08,Dental Clinic,2118.33,Expense,Health & Medical,Credit Card
+TXN00146,2026-02-09,Gold ETF,3107.28,Expense,Investments,Debit Card
+TXN00147,2026-02-10,Society Maintenance,2432.26,Expense,Bills & Utilities,UPI
+TXN00148,2026-02-10,Ola Cab,117.01,Expense,Transport,Net Banking
+TXN00149,2026-02-11,BMTC Pass,1320.87,Expense,Transport,Debit Card
+TXN00150,2026-02-11,More Supermarket,2813.44,Expense,Groceries,Cash
+TXN00151,2026-02-11,Restaurant Dinner,1720.37,Expense,Food & Dining,Net Banking
+TXN00152,2026-02-13,PPF Deposit,5301.39,Expense,Investments,Debit Card
+TXN00153,2026-02-13,Decathlon Store,1308.8,Expense,Shopping,Debit Card
+TXN00154,2026-02-15,Gas Cylinder,937.18,Expense,Bills & Utilities,Cash
+TXN00155,2026-02-15,Hotel Stay,20419.8,Expense,Travel,Credit Card
+TXN00156,2026-02-17,Petrol Pump,469.7,Expense,Transport,UPI
+TXN00157,2026-02-18,Barbeque Nation,874.44,Expense,Food & Dining,Cash
+TXN00158,2026-02-18,Disney+ Hotstar,560.81,Expense,Entertainment,Credit Card
+TXN00159,2026-02-18,Mobile Recharge,3278.98,Expense,Bills & Utilities,Debit Card
+TXN00160,2026-02-19,Dental Clinic,4462.84,Expense,Health & Medical,Net Banking
+TXN00161,2026-02-20,Piped Gas Bill,363.17,Expense,Bills & Utilities,Debit Card
+TXN00162,2026-02-22,Books Purchase,4666.27,Expense,Education,Net Banking
+TXN00163,2026-02-23,SIP – Mutual Fund,7921.71,Expense,Investments,UPI
+TXN00164,2026-02-23,McDonald's,1706.21,Expense,Food & Dining,Debit Card
+TXN00165,2026-02-23,Cafe Coffee Day,1604.92,Expense,Food & Dining,Credit Card
+TXN00166,2026-02-26,Travel Insurance,9131.86,Expense,Travel,Credit Card
+TXN00167,2026-02-27,Cafe Coffee Day,699.54,Expense,Food & Dining,Cash
+TXN00168,2026-02-27,Online Workshop,1419.09,Expense,Education,Debit Card
+TXN00169,2026-03-01,Monthly Salary,50000.0,Income,Income,Credit Card
+TXN00170,2026-03-01,PPF Deposit,3940.43,Expense,Investments,Cash
+TXN00171,2026-03-02,Gym Membership,1187.93,Expense,Health & Medical,Credit Card
+TXN00172,2026-03-02,Yoga Classes,2959.1,Expense,Health & Medical,Debit Card
+TXN00173,2026-03-02,Flipkart Order,667.67,Expense,Shopping,Net Banking
+TXN00174,2026-03-03,Petrol Pump,848.72,Expense,Transport,Cash
+TXN00175,2026-03-04,Petrol Pump,672.4,Expense,Transport,Cash
+TXN00176,2026-03-05,Electricity Bill,1218.65,Expense,Bills & Utilities,Net Banking
+TXN00177,2026-03-05,SIP – Mutual Fund,5248.66,Expense,Investments,Credit Card
+TXN00178,2026-03-05,Stationery,894.28,Expense,Education,Credit Card
+TXN00179,2026-03-05,Local Kirana,1986.24,Expense,Groceries,UPI
+TXN00180,2026-03-06,Internet Recharge,829.74,Expense,Bills & Utilities,Net Banking
+TXN00181,2026-03-06,Mobile Recharge,288.32,Expense,Bills & Utilities,Credit Card
+TXN00182,2026-03-07,Netflix,632.56,Expense,Entertainment,Cash
+TXN00183,2026-03-07,Spotify Premium,119.46,Expense,Entertainment,Cash
+TXN00184,2026-03-07,Decathlon Store,2598.44,Expense,Shopping,Debit Card
+TXN00185,2026-03-08,Zomato Order,1497.78,Expense,Food & Dining,Net Banking
+TXN00186,2026-03-10,Society Maintenance,2482.11,Expense,Bills & Utilities,Cash
+TXN00187,2026-03-12,Water Bill,2187.92,Expense,Bills & Utilities,UPI
+TXN00188,2026-03-15,Gas Cylinder,900.86,Expense,Bills & Utilities,UPI
+TXN00189,2026-03-16,Salon Visit,736.7,Expense,Personal Care,Debit Card
+TXN00190,2026-03-17,Nature's Basket,2232.94,Expense,Groceries,Cash
+TXN00191,2026-03-17,Barbeque Nation,249.96,Expense,Food & Dining,Cash
+TXN00192,2026-03-17,Coursera Subscription,876.21,Expense,Education,UPI
+TXN00193,2026-03-18,Spotify Premium,2093.75,Expense,Entertainment,UPI
+TXN00194,2026-03-20,Piped Gas Bill,358.95,Expense,Bills & Utilities,UPI
+TXN00195,2026-03-20,BookMyShow,2243.26,Expense,Entertainment,UPI
+TXN00196,2026-03-20,McDonald's,930.21,Expense,Food & Dining,Net Banking
+TXN00197,2026-03-21,Udemy Course,3625.02,Expense,Education,Credit Card
+TXN00198,2026-03-21,Flight Booking,9122.58,Expense,Travel,UPI
+TXN00199,2026-03-22,Travel Insurance,13353.6,Expense,Travel,Debit Card
+TXN00200,2026-03-22,Yoga Classes,4684.39,Expense,Health & Medical,Cash
+TXN00201,2026-03-23,Medplus Pharmacy,4207.57,Expense,Health & Medical,Net Banking
+TXN00202,2026-03-23,Coursera Subscription,3802.29,Expense,Education,Cash
+TXN00203,2026-03-23,Auto Rickshaw,970.44,Expense,Transport,Net Banking
+TXN00204,2026-03-26,Coursera Subscription,2763.25,Expense,Education,Debit Card
+TXN00205,2026-03-27,Swiggy Order,1268.52,Expense,Food & Dining,Cash
+TXN00206,2026-03-27,Movie Tickets,2177.92,Expense,Entertainment,Debit Card
+TXN00207,2026-03-27,Salon Visit,1286.04,Expense,Personal Care,Net Banking
+TXN00208,2026-03-28,Udemy Course,2449.75,Expense,Education,Debit Card
+TXN00209,2026-03-28,RD Installment,8228.88,Expense,Investments,Cash
+TXN00210,2026-03-28,Society Maintenance,1246.23,Expense,Bills & Utilities,Debit Card
+TXN00211,2026-03-29,Barbeque Nation,139.63,Expense,Food & Dining,Debit Card
+TXN00212,2026-03-29,PPF Deposit,5087.98,Expense,Investments,Net Banking
+TXN00213,2026-03-29,Health Insurance Premium,1391.7,Expense,Health & Medical,Credit Card
+TXN00214,2026-03-29,Nature's Basket,2874.88,Expense,Groceries,UPI
+TXN00215,2026-03-30,Local Kirana,1006.69,Expense,Groceries,Debit Card
+TXN00216,2026-04-01,Monthly Salary,50000.0,Income,Income,Credit Card
+TXN00217,2026-04-02,Gym Membership,1221.81,Expense,Health & Medical,Cash
+TXN00218,2026-04-02,Udemy Course,3505.35,Expense,Education,Credit Card
+TXN00219,2026-04-03,RD Installment,7057.98,Expense,Investments,Net Banking
+TXN00220,2026-04-03,Metro Recharge,1200.86,Expense,Transport,Cash
+TXN00221,2026-04-04,Reliance Fresh,968.07,Expense,Groceries,UPI
+TXN00222,2026-04-04,Piped Gas Bill,3016.01,Expense,Bills & Utilities,UPI
+TXN00223,2026-04-05,Electricity Bill,1215.29,Expense,Bills & Utilities,Net Banking
+TXN00224,2026-04-05,SIP – Mutual Fund,5125.44,Expense,Investments,Debit Card
+TXN00225,2026-04-05,H&M Store,3610.14,Expense,Shopping,Cash
+TXN00226,2026-04-05,Cafe Coffee Day,325.06,Expense,Food & Dining,Net Banking
+TXN00227,2026-04-05,Udemy Course,666.52,Expense,Education,Cash
+TXN00228,2026-04-06,Internet Recharge,806.7,Expense,Bills & Utilities,Net Banking
+TXN00229,2026-04-06,Mobile Recharge,295.46,Expense,Bills & Utilities,Net Banking
+TXN00230,2026-04-07,Netflix,650.89,Expense,Entertainment,Cash
+TXN00231,2026-04-07,Spotify Premium,123.29,Expense,Entertainment,UPI
+TXN00232,2026-04-08,Udemy Course,2981.95,Expense,Education,Credit Card
+TXN00233,2026-04-08,Coaching Fees,380.51,Expense,Education,Debit Card
+TXN00234,2026-04-08,Skincare Products,1000.89,Expense,Personal Care,Debit Card
+TXN00235,2026-04-10,Society Maintenance,2545.07,Expense,Bills & Utilities,UPI
+TXN00236,2026-04-10,Yoga Classes,3392.52,Expense,Health & Medical,Debit Card
+TXN00237,2026-04-13,Auto Rickshaw,1486.39,Expense,Transport,Debit Card
+TXN00238,2026-04-15,Gas Cylinder,865.04,Expense,Bills & Utilities,Net Banking
+TXN00239,2026-04-15,Airbnb,1133.69,Expense,Travel,Credit Card
+TXN00240,2026-04-16,Toll Tax,357.57,Expense,Transport,Debit Card
+TXN00241,2026-04-16,RD Installment,5492.03,Expense,Investments,Debit Card
+TXN00242,2026-04-17,Society Maintenance,1278.59,Expense,Bills & Utilities,Net Banking
+TXN00243,2026-04-17,PPF Deposit,3411.71,Expense,Investments,Cash
+TXN00244,2026-04-17,Bus Booking (Redbus),8161.52,Expense,Travel,Credit Card
+TXN00245,2026-04-18,Gold ETF,4110.09,Expense,Investments,Debit Card
+TXN00246,2026-04-18,Ola Cab,452.05,Expense,Transport,Credit Card
+TXN00247,2026-04-19,DMart,2655.71,Expense,Groceries,Debit Card
+TXN00248,2026-04-19,Disney+ Hotstar,750.2,Expense,Entertainment,Debit Card
+TXN00249,2026-04-20,Piped Gas Bill,338.04,Expense,Bills & Utilities,UPI
+TXN00250,2026-04-21,Cafe Coffee Day,1378.31,Expense,Food & Dining,Credit Card
+TXN00251,2026-04-23,Bus Booking (Redbus),10238.34,Expense,Travel,UPI
+TXN00252,2026-04-23,Coaching Fees,2196.75,Expense,Education,UPI
+TXN00253,2026-04-23,Movie Tickets,535.37,Expense,Entertainment,Credit Card
+TXN00254,2026-04-23,OTT Subscription,2771.09,Expense,Bills & Utilities,UPI
+TXN00255,2026-04-23,Stock Purchase,8388.64,Expense,Investments,Net Banking
+TXN00256,2026-04-24,Ajio Shopping,5699.11,Expense,Shopping,Debit Card
+TXN00257,2026-04-24,Ola Cab,416.09,Expense,Transport,Net Banking
+TXN00258,2026-04-24,Rapido Bike,501.87,Expense,Transport,Debit Card
+TXN00259,2026-04-26,Gym Membership,1559.58,Expense,Health & Medical,Cash
+TXN00260,2026-04-26,BMTC Pass,977.7,Expense,Transport,Credit Card
+TXN00261,2026-04-26,Doctor Consultation,3851.19,Expense,Health & Medical,Cash
+TXN00262,2026-04-27,Grooming Products,1284.31,Expense,Personal Care,Debit Card
+TXN00263,2026-04-27,Online Workshop,1430.93,Expense,Education,Net Banking
+TXN00264,2026-04-28,Cafe Coffee Day,802.1,Expense,Food & Dining,Credit Card
+TXN00265,2026-04-28,Prime Video,667.05,Expense,Entertainment,Credit Card
+TXN00266,2026-04-29,H&M Store,2016.51,Expense,Shopping,Credit Card
+TXN00267,2026-04-29,Gold ETF,4296.94,Expense,Investments,Cash
+TXN00268,2026-04-29,Max Fashion,1292.93,Expense,Shopping,UPI
+TXN00269,2026-04-30,Piped Gas Bill,818.14,Expense,Bills & Utilities,UPI
+TXN00270,2026-04-30,Holiday Package,7226.61,Expense,Travel,UPI
+TXN00271,2026-05-01,Monthly Salary,50000.0,Income,Income,Debit Card
+TXN00272,2026-05-02,Gym Membership,1204.73,Expense,Health & Medical,Cash
+TXN00273,2026-05-03,Internet Recharge,2400.88,Expense,Bills & Utilities,Debit Card
+TXN00274,2026-05-03,Gaming Purchase,449.37,Expense,Entertainment,Cash
+TXN00275,2026-05-05,Electricity Bill,1256.63,Expense,Bills & Utilities,Credit Card
+TXN00276,2026-05-05,SIP – Mutual Fund,5209.25,Expense,Investments,Cash
+TXN00277,2026-05-05,McDonald's,1134.49,Expense,Food & Dining,Debit Card
+TXN00278,2026-05-05,Grooming Products,202.94,Expense,Personal Care,Cash
+TXN00279,2026-05-06,Internet Recharge,799.61,Expense,Bills & Utilities,UPI
+TXN00280,2026-05-06,Mobile Recharge,310.08,Expense,Bills & Utilities,Debit Card
+TXN00281,2026-05-06,Gym Membership,4754.6,Expense,Health & Medical,Debit Card
+TXN00282,2026-05-07,Netflix,671.17,Expense,Entertainment,Cash
+TXN00283,2026-05-07,Spotify Premium,120.3,Expense,Entertainment,Credit Card
+TXN00284,2026-05-10,Society Maintenance,2468.48,Expense,Bills & Utilities,Credit Card
+TXN00285,2026-05-10,Salon Visit,1095.96,Expense,Personal Care,Cash
+TXN00286,2026-05-10,Library Fee,569.05,Expense,Education,Credit Card
+TXN00287,2026-05-11,Electricity Bill,1251.66,Expense,Bills & Utilities,UPI
+TXN00288,2026-05-13,Books Purchase,4374.09,Expense,Education,Credit Card
+TXN00289,2026-05-14,Udemy Course,4725.16,Expense,Education,Debit Card
+TXN00290,2026-05-14,Coaching Fees,1627.3,Expense,Education,Cash
+TXN00291,2026-05-14,Manicure/Pedicure,422.16,Expense,Personal Care,Cash
+TXN00292,2026-05-14,Yoga Classes,4782.12,Expense,Health & Medical,Credit Card
+TXN00293,2026-05-15,Gas Cylinder,884.17,Expense,Bills & Utilities,UPI
+TXN00294,2026-05-15,Star Bazaar,822.81,Expense,Groceries,Net Banking
+TXN00295,2026-05-16,Stationery,2860.72,Expense,Education,UPI
+TXN00296,2026-05-17,Stock Purchase,5205.62,Expense,Investments,UPI
+TXN00297,2026-05-18,Yoga Classes,3458.71,Expense,Health & Medical,UPI
+TXN00298,2026-05-19,Bus Booking (Redbus),978.53,Expense,Travel,Cash
+TXN00299,2026-05-19,Lab Tests,2543.5,Expense,Health & Medical,Debit Card
+TXN00300,2026-05-20,Piped Gas Bill,336.42,Expense,Bills & Utilities,Debit Card
+TXN00301,2026-05-21,BookMyShow,1438.8,Expense,Entertainment,Debit Card
+TXN00302,2026-05-22,Flight Booking,688.33,Expense,Travel,Debit Card
+TXN00303,2026-05-23,Skincare Products,454.64,Expense,Personal Care,Credit Card
+TXN00304,2026-05-24,Concert Tickets,2174.45,Expense,Entertainment,Debit Card
+TXN00305,2026-05-25,Salon Visit,654.07,Expense,Personal Care,Debit Card
+TXN00306,2026-05-26,Office Canteen,567.81,Expense,Food & Dining,Cash
+TXN00307,2026-05-28,Cafe Coffee Day,1985.29,Expense,Food & Dining,UPI
+TXN00308,2026-05-28,RD Installment,5035.76,Expense,Investments,Credit Card
+TXN00309,2026-05-30,Stock Purchase,3034.65,Expense,Investments,UPI
+TXN00310,2026-05-30,Bus Booking (Redbus),19916.73,Expense,Travel,Credit Card
+TXN00311,2026-05-30,Spotify Premium,2427.01,Expense,Entertainment,Cash
+TXN00312,2026-05-31,Piped Gas Bill,1856.0,Expense,Bills & Utilities,Cash
+TXN00313,2026-06-01,Monthly Salary,50000.0,Income,Income,Debit Card
+TXN00314,2026-06-01,H&M Store,6113.06,Expense,Shopping,UPI
+TXN00315,2026-06-02,Gym Membership,1159.82,Expense,Health & Medical,Cash
+TXN00316,2026-06-02,Bus Booking (Redbus),1242.0,Expense,Travel,Cash
+TXN00317,2026-06-02,Airbnb,20020.49,Expense,Travel,UPI
+TXN00318,2026-06-03,Bus Booking (Redbus),18301.68,Expense,Travel,Net Banking
+TXN00319,2026-06-05,Electricity Bill,1168.73,Expense,Bills & Utilities,Credit Card
+TXN00320,2026-06-05,SIP – Mutual Fund,5186.22,Expense,Investments,Net Banking
+TXN00321,2026-06-06,Internet Recharge,829.2,Expense,Bills & Utilities,UPI
+TXN00322,2026-06-06,Mobile Recharge,286.61,Expense,Bills & Utilities,Net Banking
+TXN00323,2026-06-07,Netflix,669.51,Expense,Entertainment,Cash
+TXN00324,2026-06-07,Spotify Premium,122.16,Expense,Entertainment,Credit Card
+TXN00325,2026-06-07,Toll Tax,559.74,Expense,Transport,UPI
+TXN00326,2026-06-08,Ajio Shopping,5081.91,Expense,Shopping,Cash
+TXN00327,2026-06-09,Ola Cab,496.97,Expense,Transport,UPI
+TXN00328,2026-06-09,Swiggy Order,1720.31,Expense,Food & Dining,Cash
+TXN00329,2026-06-10,Society Maintenance,2539.94,Expense,Bills & Utilities,Cash
+TXN00330,2026-06-11,BookMyShow,1147.35,Expense,Entertainment,Cash
+TXN00331,2026-06-11,Swiggy Order,942.99,Expense,Food & Dining,Debit Card
+TXN00332,2026-06-12,Udemy Course,2066.51,Expense,Education,Net Banking
+TXN00333,2026-06-12,Star Bazaar,2779.25,Expense,Groceries,Debit Card
+TXN00334,2026-06-13,Manicure/Pedicure,523.52,Expense,Personal Care,Cash
+TXN00335,2026-06-13,Office Canteen,175.74,Expense,Food & Dining,Net Banking
+TXN00336,2026-06-13,Udemy Course,338.57,Expense,Education,Cash
+TXN00337,2026-06-14,Chai Point,1829.84,Expense,Food & Dining,UPI
+TXN00338,2026-06-14,Library Fee,1552.5,Expense,Education,Net Banking
+TXN00339,2026-06-14,Yoga Classes,4873.87,Expense,Health & Medical,Net Banking
+TXN00340,2026-06-14,Dental Clinic,2429.32,Expense,Health & Medical,Debit Card
+TXN00341,2026-06-15,Gas Cylinder,941.79,Expense,Bills & Utilities,Cash
+TXN00342,2026-06-15,RD Installment,5113.79,Expense,Investments,Net Banking
+TXN00343,2026-06-17,Toll Tax,702.6,Expense,Transport,Credit Card
+TXN00344,2026-06-17,Mobile Recharge,2490.14,Expense,Bills & Utilities,Net Banking
+TXN00345,2026-06-18,DMart,1023.86,Expense,Groceries,Net Banking
+TXN00346,2026-06-18,Netflix,1184.81,Expense,Entertainment,Credit Card
+TXN00347,2026-06-19,Bus Booking (Redbus),5111.87,Expense,Travel,Cash
+TXN00348,2026-06-19,Haircut,1263.47,Expense,Personal Care,UPI
+TXN00349,2026-06-19,Grooming Products,1255.44,Expense,Personal Care,Cash
+TXN00350,2026-06-20,Piped Gas Bill,358.93,Expense,Bills & Utilities,Credit Card
+TXN00351,2026-06-21,Cafe Coffee Day,1855.43,Expense,Food & Dining,Cash
+TXN00352,2026-06-21,Cafe Coffee Day,1319.24,Expense,Food & Dining,Cash
+TXN00353,2026-06-22,BMTC Pass,252.68,Expense,Transport,Cash
+TXN00354,2026-06-23,Internet Recharge,2125.04,Expense,Bills & Utilities,UPI
+TXN00355,2026-06-25,Apollo Pharmacy,1100.4,Expense,Health & Medical,Debit Card
+TXN00356,2026-06-25,Restaurant Dinner,1046.91,Expense,Food & Dining,Debit Card
+TXN00357,2026-06-27,Apollo Pharmacy,1192.81,Expense,Health & Medical,Net Banking
+TXN00358,2026-06-28,Haircut,956.73,Expense,Personal Care,UPI
+TXN00359,2026-06-29,OTT Subscription,2438.41,Expense,Bills & Utilities,Cash
+TXN00360,2026-06-30,More Supermarket,2762.72,Expense,Groceries,Credit Card
+TXN00361,2026-06-30,Toll Tax,700.47,Expense,Transport,UPI
+TXN00362,2026-06-30,Reliance Fresh,1652.31,Expense,Groceries,Cash
+TXN00363,2026-07-01,Monthly Salary,50000.0,Income,Income,Debit Card
+TXN00364,2026-07-01,Barbershop,581.26,Expense,Personal Care,Cash
+TXN00365,2026-07-02,Gym Membership,1140.86,Expense,Health & Medical,UPI
+TXN00366,2026-07-02,Haircut,1440.81,Expense,Personal Care,Net Banking
+TXN00367,2026-07-02,More Supermarket,1127.47,Expense,Groceries,UPI
+TXN00368,2026-07-03,Barbershop,320.41,Expense,Personal Care,Cash
+TXN00369,2026-07-05,Electricity Bill,1187.88,Expense,Bills & Utilities,Debit Card
+TXN00370,2026-07-05,SIP – Mutual Fund,4864.47,Expense,Investments,UPI
+TXN00371,2026-07-05,Lifestyle Store,6492.59,Expense,Shopping,Net Banking
+TXN00372,2026-07-06,Internet Recharge,794.05,Expense,Bills & Utilities,Cash
+TXN00373,2026-07-06,Mobile Recharge,297.55,Expense,Bills & Utilities,Credit Card
+TXN00374,2026-07-07,Netflix,631.13,Expense,Entertainment,Debit Card
+TXN00375,2026-07-07,Spotify Premium,113.3,Expense,Entertainment,Cash
+TXN00376,2026-07-08,Manicure/Pedicure,531.79,Expense,Personal Care,Credit Card
+TXN00377,2026-07-09,Barbeque Nation,1925.5,Expense,Food & Dining,Net Banking
+TXN00378,2026-07-09,Haircut,1066.85,Expense,Personal Care,Net Banking
+TXN00379,2026-07-10,Society Maintenance,2432.53,Expense,Bills & Utilities,Credit Card
+TXN00380,2026-07-10,Udemy Course,4516.48,Expense,Education,Debit Card
+TXN00381,2026-07-11,More Supermarket,1751.26,Expense,Groceries,Debit Card
+TXN00382,2026-07-13,DMart,2846.65,Expense,Groceries,Cash
+TXN00383,2026-07-14,Skincare Products,798.26,Expense,Personal Care,Debit Card
+TXN00384,2026-07-15,Gas Cylinder,932.37,Expense,Bills & Utilities,UPI
+TXN00385,2026-07-16,Skincare Products,1452.78,Expense,Personal Care,Credit Card
+TXN00386,2026-07-18,Max Fashion,2811.61,Expense,Shopping,Debit Card
+TXN00387,2026-07-18,PPF Deposit,620.2,Expense,Investments,Net Banking
+TXN00388,2026-07-18,Manicure/Pedicure,1337.16,Expense,Personal Care,UPI
+TXN00389,2026-07-18,Barbershop,128.47,Expense,Personal Care,Net Banking
+TXN00390,2026-07-19,Max Fashion,6727.37,Expense,Shopping,Net Banking
+TXN00391,2026-07-19,Movie Tickets,970.23,Expense,Entertainment,Credit Card
+TXN00392,2026-07-20,Piped Gas Bill,350.5,Expense,Bills & Utilities,Debit Card
+TXN00393,2026-07-20,SIP – Mutual Fund,5540.75,Expense,Investments,Credit Card
+TXN00394,2026-07-24,Gym Membership,1456.53,Expense,Health & Medical,Debit Card
+TXN00395,2026-07-26,Hotel Stay,9415.5,Expense,Travel,Debit Card
+TXN00396,2026-07-27,Netflix,2388.17,Expense,Entertainment,Cash
+TXN00397,2026-07-27,Gold ETF,7858.76,Expense,Investments,Net Banking
+TXN00398,2026-07-28,Health Insurance Premium,4152.03,Expense,Health & Medical,UPI
+TXN00399,2026-07-30,Grooming Products,1262.66,Expense,Personal Care,Debit Card
+TXN00400,2026-07-30,Gaming Purchase,854.53,Expense,Entertainment,Debit Card
+TXN00401,2026-08-01,Monthly Salary,50000.0,Income,Income,Net Banking
+TXN00402,2026-08-02,Gym Membership,1190.83,Expense,Health & Medical,Net Banking
+TXN00403,2026-08-03,Books Purchase,1795.71,Expense,Education,Cash
+TXN00404,2026-08-05,Electricity Bill,1165.71,Expense,Bills & Utilities,Credit Card
+TXN00405,2026-08-05,SIP – Mutual Fund,5181.92,Expense,Investments,UPI
+TXN00406,2026-08-06,Internet Recharge,816.85,Expense,Bills & Utilities,Cash
+TXN00407,2026-08-06,Mobile Recharge,301.28,Expense,Bills & Utilities,Credit Card
+TXN00408,2026-08-07,Netflix,667.47,Expense,Entertainment,Net Banking
+TXN00409,2026-08-07,Spotify Premium,115.32,Expense,Entertainment,UPI
+TXN00410,2026-08-07,More Supermarket,1831.03,Expense,Groceries,Credit Card
+TXN00411,2026-08-08,Train Ticket,10869.74,Expense,Travel,Debit Card
+TXN00412,2026-08-10,Society Maintenance,2539.75,Expense,Bills & Utilities,Debit Card
+TXN00413,2026-08-11,Bus Ticket,659.65,Expense,Transport,Net Banking
+TXN00414,2026-08-11,Myntra Shopping,5211.6,Expense,Shopping,Net Banking
+TXN00415,2026-08-12,Local Kirana,439.72,Expense,Groceries,Net Banking
+TXN00416,2026-08-13,Netflix,1997.64,Expense,Entertainment,UPI
+TXN00417,2026-08-13,RD Installment,3199.4,Expense,Investments,Cash
+TXN00418,2026-08-14,Doctor Consultation,4643.67,Expense,Health & Medical,Credit Card
+TXN00419,2026-08-14,Airbnb,23775.97,Expense,Travel,Net Banking
+TXN00420,2026-08-14,Zara Purchase,1238.43,Expense,Shopping,Cash
+TXN00421,2026-08-15,Gas Cylinder,915.6,Expense,Bills & Utilities,UPI
+TXN00422,2026-08-15,Netflix,1085.94,Expense,Entertainment,Net Banking
+TXN00423,2026-08-15,Train Ticket,17036.93,Expense,Travel,Cash
+TXN00424,2026-08-15,McDonald's,559.3,Expense,Food & Dining,UPI
+TXN00425,2026-08-16,Society Maintenance,2508.23,Expense,Bills & Utilities,Debit Card
+TXN00426,2026-08-17,Grooming Products,1408.59,Expense,Personal Care,Credit Card
+TXN00427,2026-08-17,Gas Cylinder,2938.4,Expense,Bills & Utilities,Cash
+TXN00428,2026-08-17,RD Installment,1161.06,Expense,Investments,UPI
+TXN00429,2026-08-18,Flight Booking,22141.88,Expense,Travel,Credit Card
+TXN00430,2026-08-20,Piped Gas Bill,334.62,Expense,Bills & Utilities,Debit Card
+TXN00431,2026-08-20,Lab Tests,4308.86,Expense,Health & Medical,Net Banking
+TXN00432,2026-08-22,RD Installment,4268.22,Expense,Investments,Credit Card
+TXN00433,2026-08-22,Health Insurance Premium,3605.6,Expense,Health & Medical,Net Banking
+TXN00434,2026-08-23,Reliance Fresh,1517.4,Expense,Groceries,Net Banking
+TXN00435,2026-08-23,Haircut,316.62,Expense,Personal Care,Net Banking
+TXN00436,2026-08-23,Electricity Bill,2125.63,Expense,Bills & Utilities,Credit Card
+TXN00437,2026-08-24,RD Installment,8719.98,Expense,Investments,Net Banking
+TXN00438,2026-08-24,Online Workshop,4635.94,Expense,Education,Cash
+TXN00439,2026-08-25,Prime Video,206.41,Expense,Entertainment,Cash
+TXN00440,2026-08-27,Yoga Classes,720.06,Expense,Health & Medical,Credit Card
+TXN00441,2026-08-29,Movie Tickets,518.19,Expense,Entertainment,UPI
+TXN00442,2026-08-31,Hotel Stay,4694.42,Expense,Travel,Cash
+TXN00443,2026-08-31,Disney+ Hotstar,1800.98,Expense,Entertainment,Debit Card
+TXN00444,2026-09-01,Monthly Salary,50000.0,Income,Income,UPI
+TXN00445,2026-09-02,Gym Membership,1240.32,Expense,Health & Medical,UPI
+TXN00446,2026-09-02,Grooming Products,735.2,Expense,Personal Care,Cash
+TXN00447,2026-09-02,Salon Visit,984.74,Expense,Personal Care,Cash
+TXN00448,2026-09-02,Books Purchase,4841.94,Expense,Education,Cash
+TXN00449,2026-09-03,Manicure/Pedicure,1331.06,Expense,Personal Care,UPI
+TXN00450,2026-09-05,Electricity Bill,1169.84,Expense,Bills & Utilities,Credit Card
+TXN00451,2026-09-05,SIP – Mutual Fund,5213.18,Expense,Investments,Credit Card
+TXN00452,2026-09-06,Internet Recharge,801.9,Expense,Bills & Utilities,Credit Card
+TXN00453,2026-09-06,Mobile Recharge,296.66,Expense,Bills & Utilities,Debit Card
+TXN00454,2026-09-06,Petrol Pump,125.66,Expense,Transport,Net Banking
+TXN00455,2026-09-06,Movie Tickets,2080.57,Expense,Entertainment,UPI
+TXN00456,2026-09-07,Netflix,646.57,Expense,Entertainment,UPI
+TXN00457,2026-09-07,Spotify Premium,118.32,Expense,Entertainment,Cash
+TXN00458,2026-09-07,PPF Deposit,4917.39,Expense,Investments,Net Banking
+TXN00459,2026-09-07,Travel Insurance,15651.25,Expense,Travel,Cash
+TXN00460,2026-09-07,Rapido Bike,1299.15,Expense,Transport,Debit Card
+TXN00461,2026-09-08,Uber Ride,232.98,Expense,Transport,Cash
+TXN00462,2026-09-09,Haldiram's,887.44,Expense,Food & Dining,Cash
+TXN00463,2026-09-09,RD Installment,3695.77,Expense,Investments,Net Banking
+TXN00464,2026-09-10,Society Maintenance,2399.48,Expense,Bills & Utilities,Cash
+TXN00465,2026-09-10,Skincare Products,1262.8,Expense,Personal Care,Cash
+TXN00466,2026-09-11,Nature's Basket,1482.52,Expense,Groceries,UPI
+TXN00467,2026-09-11,Salon Visit,803.6,Expense,Personal Care,Credit Card
+TXN00468,2026-09-12,Skincare Products,750.82,Expense,Personal Care,Cash
+TXN00469,2026-09-14,Myntra Shopping,5137.51,Expense,Shopping,UPI
+TXN00470,2026-09-15,Gas Cylinder,869.97,Expense,Bills & Utilities,Net Banking
+TXN00471,2026-09-15,Online Workshop,2321.8,Expense,Education,UPI
+TXN00472,2026-09-16,Netflix,1827.41,Expense,Entertainment,Debit Card
+TXN00473,2026-09-17,Library Fee,2796.88,Expense,Education,Cash
+TXN00474,2026-09-19,SIP – Mutual Fund,1941.41,Expense,Investments,Cash
+TXN00475,2026-09-20,Piped Gas Bill,349.35,Expense,Bills & Utilities,Net Banking
+TXN00476,2026-09-20,PPF Deposit,1126.16,Expense,Investments,UPI
+TXN00477,2026-09-21,Train Ticket,17947.74,Expense,Travel,Net Banking
+TXN00478,2026-09-23,Decathlon Store,4031.4,Expense,Shopping,Credit Card
+TXN00479,2026-09-24,Holiday Package,2038.78,Expense,Travel,Net Banking
+TXN00480,2026-09-26,Gold ETF,3570.48,Expense,Investments,Debit Card
+TXN00481,2026-09-28,Petrol Pump,1248.62,Expense,Transport,UPI
+TXN00482,2026-09-28,Haldiram's,1827.84,Expense,Food & Dining,Debit Card
+TXN00483,2026-09-29,Gym Membership,870.93,Expense,Health & Medical,UPI
+TXN00484,2026-09-29,Prime Video,430.24,Expense,Entertainment,Debit Card
+TXN00485,2026-10-01,Monthly Salary,50000.0,Income,Income,UPI
+TXN00486,2026-10-02,Gym Membership,1166.12,Expense,Health & Medical,UPI
+TXN00487,2026-10-02,DMart,2379.58,Expense,Groceries,Credit Card
+TXN00488,2026-10-02,Haldiram's,1269.74,Expense,Food & Dining,Debit Card
+TXN00489,2026-10-04,Domino's Pizza,1079.36,Expense,Food & Dining,Cash
+TXN00490,2026-10-05,Electricity Bill,1159.76,Expense,Bills & Utilities,UPI
+TXN00491,2026-10-05,SIP – Mutual Fund,5039.59,Expense,Investments,Cash
+TXN00492,2026-10-05,Piped Gas Bill,578.76,Expense,Bills & Utilities,Credit Card
+TXN00493,2026-10-05,Reliance Fresh,241.61,Expense,Groceries,Credit Card
+TXN00494,2026-10-05,Prime Video,1533.39,Expense,Entertainment,Credit Card
+TXN00495,2026-10-06,Internet Recharge,837.78,Expense,Bills & Utilities,Debit Card
+TXN00496,2026-10-06,Mobile Recharge,311.75,Expense,Bills & Utilities,Net Banking
+TXN00497,2026-10-07,Netflix,635.06,Expense,Entertainment,Cash
+TXN00498,2026-10-07,Spotify Premium,120.93,Expense,Entertainment,Net Banking
+TXN00499,2026-10-08,Star Bazaar,2723.39,Expense,Groceries,Cash
+TXN00500,2026-10-08,Netflix,1419.99,Expense,Entertainment,Debit Card
+TXN00501,2026-10-09,Spotify Premium,737.47,Expense,Entertainment,Credit Card
+TXN00502,2026-10-09,Netflix,1052.97,Expense,Entertainment,UPI
+TXN00503,2026-10-10,Society Maintenance,2413.7,Expense,Bills & Utilities,Debit Card
+TXN00504,2026-10-10,PPF Deposit,4843.63,Expense,Investments,UPI
+TXN00505,2026-10-10,Restaurant Dinner,726.63,Expense,Food & Dining,Net Banking
+TXN00506,2026-10-12,Society Maintenance,2819.33,Expense,Bills & Utilities,Credit Card
+TXN00507,2026-10-12,Train Ticket,23794.26,Expense,Travel,Debit Card
+TXN00508,2026-10-13,Petrol Pump,638.81,Expense,Transport,UPI
+TXN00509,2026-10-13,PPF Deposit,6295.73,Expense,Investments,Credit Card
+TXN00510,2026-10-15,Gas Cylinder,860.49,Expense,Bills & Utilities,Debit Card
+TXN00511,2026-10-15,Flight Booking,3652.25,Expense,Travel,UPI
+TXN00512,2026-10-15,Ola Cab,1448.55,Expense,Transport,Credit Card
+TXN00513,2026-10-16,Society Maintenance,3212.34,Expense,Bills & Utilities,Credit Card
+TXN00514,2026-10-18,Star Bazaar,2531.95,Expense,Groceries,Debit Card
+TXN00515,2026-10-20,Piped Gas Bill,334.5,Expense,Bills & Utilities,Cash
+TXN00516,2026-10-20,Bus Ticket,363.76,Expense,Transport,Net Banking
+TXN00517,2026-10-21,Mobile Recharge,2391.07,Expense,Bills & Utilities,Debit Card
+TXN00518,2026-10-21,Books Purchase,4636.69,Expense,Education,Cash
+TXN00519,2026-10-23,Online Workshop,1074.93,Expense,Education,Credit Card
+TXN00520,2026-10-25,Medplus Pharmacy,2602.27,Expense,Health & Medical,Net Banking

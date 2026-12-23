@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit cache
+.streamlit/
+
+# Uploaded user files (privacy)
+uploads/
+user_data/
+*.personal.csv
+
+# Generated model artifacts (can be re-trained)
+models/*.pkl
+models/*.joblib
+!models/.gitkeep
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
+*.egg-info/
+
+# Distribution
+dist/
+build/
+
+# Logs
+*.log
